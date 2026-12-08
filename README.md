@@ -99,7 +99,7 @@ The project focuses on server management, moderation, community engagement, inte
 
 [![YouTube](https://img.shields.io/badge/YouTube-eralz411-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@eralz411)
 
-[![TikTok](https://img.shields.io/badge/TikTok-eralz411-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@eralz411)
+[![TikTok](https://img.shields.io/badge/TikTok-eralz41-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@eralz411)
 
 [![Instagram](https://img.shields.io/badge/Instagram-eralz411-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/eralz411/)
 
