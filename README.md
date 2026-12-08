@@ -1,3 +1,4 @@
+
 # Eralz | إيرالز
 
 **Discord Bot Developer · BDScript 2 · Creator of DartelX**
@@ -14,7 +15,7 @@
 
 أهتم بتطوير البوتات والأنظمة البرمجية وواجهات المستخدم، وأسعى إلى تقديم حلول برمجية تساعد في إدارة مجتمعات Discord وتحسين تجربة المستخدم.
 
-أستخدم اسم المستخدم **eralz411** باعتباره معرّفي الرسمي والموحّد عبر منصات التواصل الاجتماعي.
+أستخدم اسم المستخدم **eralz411** باعتباره معرّفي الرسمي الرئيسي عبر منصات التواصل الاجتماعي، بينما أستخدم **eralz41** مؤقتًا على TikTok.
 
 Eralz (إيرالز) هو لقبي وهويتي الرقمية كمطوّر، بينما DartelX هو اسم مشروع البوت الذي أقوم بتطويره.
 
@@ -24,7 +25,7 @@ I'm Eralz, a Discord bot developer specializing in BDScript 2 and Bot Designer f
 
 I'm the creator and developer of DartelX. My interests include Discord bot development, software systems, user interfaces, and digital tools.
 
-My official and unified username is **eralz411**.
+My primary official username is **eralz411**, while my temporary TikTok username is **eralz41**.
 
 Eralz is my personal developer identity, while DartelX is the name of my Discord bot project.
 
@@ -93,13 +94,15 @@ The project focuses on server management, moderation, community engagement, inte
 
 ## حساباتي الرسمية | Official Socials
 
-أستخدم المعرّف **eralz411** عبر جميع حساباتي الرسمية.
+أستخدم المعرّف **eralz411** في معظم حساباتي الرسمية، ومعرّف **eralz41** مؤقتًا على TikTok.
+
+My primary username is **eralz411** across most platforms, with **eralz41** as my temporary TikTok username.
 
 [![GitHub](https://img.shields.io/badge/GitHub-eralz411-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eralz411)
 
 [![YouTube](https://img.shields.io/badge/YouTube-eralz411-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@eralz411)
 
-[![TikTok](https://img.shields.io/badge/TikTok-eralz41-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@eralz411)
+[![TikTok](https://img.shields.io/badge/TikTok-eralz41-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@eralz41)
 
 [![Instagram](https://img.shields.io/badge/Instagram-eralz411-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/eralz411/)
 
@@ -107,7 +110,7 @@ The project focuses on server management, moderation, community engagement, inte
 
 - GitHub: [eralz411](https://github.com/eralz411)
 - YouTube: [@eralz411](https://www.youtube.com/@eralz411)
-- TikTok: [@eralz411](https://www.tiktok.com/@eralz411)
+- TikTok: [@eralz41](https://www.tiktok.com/@eralz41)
 - Instagram: [@eralz411](https://www.instagram.com/eralz411/)
 - Discord Username: eralz411
 
@@ -120,6 +123,7 @@ The project focuses on server management, moderation, community engagement, inte
 | Developer Name | Eralz |
 | Arabic Name | إيرالز |
 | Official Username | eralz411 |
+| Temporary TikTok Username | eralz41 |
 | Role | Discord Bot Developer |
 | Specialization | BDScript 2 |
 | Development Platform | BDFD |
